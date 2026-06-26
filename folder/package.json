@@ -1,0 +1,13 @@
+{
+  "name": "folder",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node main.js"
+  },
+  "keywords": [],
+  "author": "Liza",
+  "license": "ISC",
+  "description": "it's frontend homework about Node.js and npm"
+}
